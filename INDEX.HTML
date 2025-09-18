@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Exercises with Tailwind</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+  <!-- Header -->
+  <div class="flex flex-col justify-center items-center mb-8">
+    <h1 class="font-bold text-5xl mb-2">I practice HTML</h1>
+    <p class="text-2xl text-gray-700 text-center">I am trying to push myself to improve and learn HTML better.</p>
+  </div>
+
+  <!-- List -->
+  <ul class="flex flex-col justify-center items-center text-2xl mb-8 list-disc pl-5">
+    <li>Banana</li>
+    <li>Peas</li>
+    <li>Potatoes</li>
+    <li>Beans</li>
+  </ul>
+
+  <!-- Link -->
+  <a href="https://chatgpt.com" class="text-blue-600 underline mb-8 block text-center">ChatGPT</a>
+
+  <!-- Image -->
+  <div class="flex justify-center mb-8">
+    <img src="flower image.webp" alt="Love flower" class="w-1/4 h-auto rounded-full">
+  </div>
+
+  <!-- Table -->
+  <div class="flex justify-center mb-8">
+    <table class="border border-gray-400 rounded-lg text-center">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="border border-gray-400 px-4 py-2">Teacher</th>
+          <th class="border border-gray-400 px-4 py-2">Years</th>
+          <th class="border border-gray-400 px-4 py-2">Students</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hover:bg-gray-100">
+          <td class="border border-gray-400 px-4 py-2">Egide</td>
+          <td class="border border-gray-400 px-4 py-2">3</td>
+          <td class="border border-gray-400 px-4 py-2">45</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Form -->
+  <div class="flex justify-center">
+    <form class="bg-white p-6 rounded-lg shadow-md w-full max-w-md">
+      <fieldset class="flex flex-col gap-4">
+        <label for="email" class="font-semibold">Your Email:</label>
+        <input type="text" id="email" name="email" class="border border-gray-300 p-2 rounded w-full">
+
+        <label class="font-semibold">Your Gender:</label>
+        <div class="flex gap-4 items-center">
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </div>
+
+        <label for="country" class="font-semibold">Your Country:</label>
+        <select name="country" id="country" class="border border-gray-300 p-2 rounded w-full">
+          <option value="Rwanda">Rwanda</option>
+          <option value="Kenya">Kenya</option>
+        </select>
+
+        <button type="submit" class="bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition">
+          Submit
+        </button>
+      </fieldset>
+    </form>
+  </div>
+
+</body>
+</html>
